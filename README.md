@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Asik%20Codes&fontSize=64&fontColor=ffffff&animation=twinkling&desc=Full-Stack%20Developer%20%C2%B7%20Bangladesh&descSize=20&descAlignY=62" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Asik%20Codes&fontSize=64&fontColor=ffffff&animation=twinkling" width="100%" />
 
 ### Full-Stack Developer · Bangladesh
 

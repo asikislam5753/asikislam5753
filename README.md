@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Asik Codes 👋
 
-<!--
-**asikislam5753/asikislam5753** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer** building fast, useful web products.
 
-Here are some ideas to get you started:
+🌐 Portfolio: [asikcodes.cv](https://asikcodes.cv)
+🚀 Featured: BD Job AutoFill — Teletalk/BD govt job form autofill
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## < Technical Skills />
+
+**Programming Languages:** JavaScript · TypeScript · Python · SQL · HTML/CSS
+**Libraries & Frameworks:** React / Next.js · Node.js / Express · Tailwind CSS · Framer Motion · REST & GraphQL APIs
+**Databases:** PostgreSQL · MongoDB · Redis · Firebase Firestore
+**Development Tools:** Git · Docker · Postman · VS Code · Figma
+**CI/CD:** GitHub Actions
+**Deployment:** Firebase Hosting · AWS · Vercel · Linux VPS
+**Operating Systems:** Linux · Windows
+
+## 📝 Blog
+
+I write about React performance, Rust CLI tools and API design — in Bangla and English — at [asikcodes.cv/#blog](https://asikcodes.cv/#blog).
+
+## 📫 Contact
+
+Reach me through the contact form at [asikcodes.cv](https://asikcodes.cv).

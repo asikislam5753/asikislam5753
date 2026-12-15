@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Asik%20Codes&fontSize=64&fontColor=ffffff&animation=twinkling&desc=Full-Stack%20Developer%20%C2%B7%20Bangladesh&descSize=20&descAlignY=72&fontAlignY=34" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Asik%20Codes&fontSize=64&fontColor=ffffff&animation=twinkling&desc=Full-Stack%20Developer%20%C2%B7%20Bangladesh&descSize=20&descAlignY=62" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=FF6B35&center=true&vCenter=true&width=600&lines=Building+fast%2C+useful+web+products;React+%C2%B7+Node.js+%C2%B7+Firebase;Love+to+write+code+%E2%9C%8D%EF%B8%8F)](https://asikcodes.cv)
 
@@ -32,7 +32,6 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
@@ -50,7 +49,7 @@
 
 <img src="https://streak-stats.demolab.com?user=asikislam5753&theme=github-dark-blue&hide_border=true" />
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=asikislam5753&theme=react-dark&hide_border=true" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
 
 </div>

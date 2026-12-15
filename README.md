@@ -40,7 +40,7 @@
 
 ## 🚀 Featured Project
 
-> **BD Job AutoFill** — Teletalk/BD government job form autofill for Android & PC.
+> **BD Job AutoFill** — job form autofill for Android & PC.
 
 ## 📊 GitHub Stats
 

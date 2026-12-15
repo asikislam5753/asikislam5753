@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Asik%20Codes&fontSize=64&fontColor=ffffff&animation=twinkling" width="100%" />
 
-### Full-Stack Developer · Bangladesh
+### Full-Stack Developer
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=FF6B35&center=true&vCenter=true&width=600&lines=Building+fast%2C+useful+web+products;React+%C2%B7+Node.js+%C2%B7+Firebase;Love+to+write+code+%E2%9C%8D%EF%B8%8F)](https://asikcodes.cv)
 
